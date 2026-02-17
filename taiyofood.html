@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Plakat  Varieties</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">Plakat betta Collection</h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/HANGING FILTER 5.8 W  SOBO WP-308H.jpg">
+    <h3>HANGING FILTER 5.8 W  </h3>
+    <p>₹220 per piece</p>
+    <button onclick="buyFish('HANGING FILTER 5.8 W  SOBO WP-308H',220,'HANGING FILTER 5.8 W  SOBO WP-308H.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/HANGIING FILTER 6 W SOBO WP-408H.webp">
+    <h3>HANGIING FILTER 6 W SOBO </h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('HANGIING FILTER 6 W SOBO ',180,'HANGIING FILTER 6 W SOBO WP-408H.webp')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/HANGING FILTER 6 W SOBO WP-628H.jpg">
+    <h3>HANGING FILTER 6 W SOBO WP-628H</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('HANGING FILTER 6 W SOBO ',120,'HANGING FILTER 6 W SOBO WP-628H.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/HANGING FILTER 6.8 W SOBO WP-508H.jpg">
+    <h3>HANGING FILTER 6.8 W SOBO </h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('HANGING FILTER 6.8 W SOBO ',180,'HANGING FILTER 6.8 W SOBO WP-508H.jpg')">Buy</button>
+  </div>
+  <div class="fish-card">
+    <img src="images/HANGING FILTER 6.8 SOBO 638H.jpg">
+    <h3>HANGING FILTER 6.8 SOBO </h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('HANGING FILTER 6.8 SOBO',180,'HANGING FILTER 6.8 SOBO 638H.jpg')">Buy</button>
+  </div>
+  
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =
+    `buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>

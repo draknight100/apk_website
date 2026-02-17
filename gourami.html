@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gourami Fish Varieties</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">Gourami Fish Collection</h2>
+
+<div class="fish-grid">
+
+  <!-- 1 -->
+  <div class="fish-card">
+    <img src="images/gro.jpg"
+         onclick="buyFish('Blue Gourami Fish',400,'images/gro.jpg')">
+    <h3>Blue Gourami Fish</h3>
+    <p>₹400 per pair</p>
+    <button onclick="buyFish('Blue Gourami Fish',400,'images/gro.jpg')">Buy</button>
+  </div>
+
+  <!-- 2 -->
+  <div class="fish-card">
+    <img src="images/gro2.jpg"
+         onclick="buyFish('Neon Gourami Fish',400,'images/gro2.jpg')">
+    <h3>Neon Gourami Fish</h3>
+    <p>₹400 per pair</p>
+    <button onclick="buyFish('Neon Gourami Fish',400,'images/gro2.jpg')">Buy</button>
+  </div>
+
+  <!-- 3 -->
+  <div class="fish-card">
+    <img src="images/gro3.jpg"
+         onclick="buyFish('Kissing Gourami Fish',400,'images/gro3.jpg')">
+    <h3>Kissing Gourami Fish</h3>
+    <p>₹400 per pair</p>
+    <button onclick="buyFish('Kissing Gourami Fish',400,'images/gro3.jpg')">Buy</button>
+  </div>
+
+  <!-- 4 -->
+  <div class="fish-card">
+    <img src="images/gro4.jpg"
+         onclick="buyFish('Giant Gourami Fish',400,'images/gro4.jpg')">
+    <h3>Giant Gourami Fish</h3>
+
+    <select class="sizeSelect" onchange="updatePrice(this)">
+      <option value="">Select Size</option>
+      <option value="30">Small – ₹30</option>
+      <option value="45">Medium – ₹45</option>
+      <option value="70">Large – ₹70</option>
+    </select>
+
+    <p>Price: ₹<span class="price">0</span></p>
+  
+    <button onclick="buyFish('Giant Gourami Fish',400,'images/gro4.jpg')">Buy</button>
+  </div>
+
+  <!-- 5 -->
+  <div class="fish-card">
+    <img src="images/gro5.jpg"
+         onclick="buyFish('Dwarf Gourami Fish',400,'images/gro5.jpg')">
+    <h3>Dwarf Gourami Fish</h3>
+    <p>₹400 per pair</p>
+    <button onclick="buyFish('Dwarf Gourami Fish',400,'images/gro5.jpg')">Buy</button>
+  </div>
+
+  <!-- 6 -->
+  <div class="fish-card">
+    <img src="images/gro6.jpg"
+         onclick="buyFish('Yellow Gourami Fish',400,'images/gro6.jpg')">
+    <h3>Yellow Gourami Fish</h3>
+    <p>₹400 per pair</p>
+    <button onclick="buyFish('Yellow Gourami Fish',400,'images/gro6.jpg')">Buy</button>
+  </div>
+
+  <!-- 7 -->
+  <div class="fish-card">
+    <img src="images/gro7.jpg"
+         onclick="buyFish('Red Colisa Gourami',400,'images/gro7.jpg')">
+    <h3>Red Colisa Gourami</h3>
+    <p>₹400 per pair</p>
+    <button onclick="buyFish('Red Colisa Gourami',400,'images/gro7.jpg')">Buy</button>
+  </div>
+
+</div>
+
+<!-- ✅ IMPORTANT: JS FILE -->
+<script src="script.js"></script>
+
+</body>
+</html>

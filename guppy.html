@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Guppy Varieties</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">🐟 All Guppy Fish</h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/guppy.jpg">
+    <h3>Purpleberry Guppy</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Purpleberry Guppy',180,'guppy.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/guppy1.jpg">
+    <h3>Full Red Guppy</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Full Red Guppy',180,'guppy1.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/guppy2.jpg">
+    <h3>White Texdo Guppy</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('White Texdo Guppy',120,'guppy2.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/guppy3.jpg">
+    <h3>HP Blue Guppy</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('HP Blue Guppy',180,'guppy3.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/guppy4.jpg">
+    <h3>Red Ear Koi Guppy</h3>
+    <p>₹300 per pair</p>
+    <button onclick="buyFish('Red Ear Koi Guppy',300,'guppy4.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/guppy5.jpg">
+    <h3>Full Gold Guppy</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Full Gold Guppy',180,'guppy5.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/guppy6.jpg">
+    <h3>Platinum Dumbo Ear Guppy</h3>
+    <p>₹170 per pair</p>
+    <button onclick="buyFish('Platinum Dumbo Ear Guppy',170,'guppy6.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/guppy7.jpg">
+    <h3>Electric Blue Guppy</h3>
+    <p>₹150 per pair</p>
+    <button onclick="buyFish('Electric Blue Guppy',150,'guppy7.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/guppy8.jpg">
+    <h3>Metal Red Lace Guppy</h3>
+    <p>₹160 per pair</p>
+    <button onclick="buyFish('Metal Red Lace Guppy',160,'guppy8.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/guppy9.jpg">
+    <h3>Blue Metal Snakeskin Guppy</h3>
+    <p>₹190 per pair</p>
+    <button onclick="buyFish('Blue Metal Snakeskin Guppy',190,'guppy9.jpg')">Buy</button>
+  </div>
+
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =
+    `buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>

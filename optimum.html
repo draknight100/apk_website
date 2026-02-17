@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Optimum Food Varieties</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center"id="colour">Optimum Fish  Collection</h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/OPTIMUM MICRO PELLET 50G.jpg">
+    <h3>OPTIMUM MICRO PELLET 50G</h3>
+    <p>₹220 per piece</p>
+    <button onclick="buyFish('OPTIMUM MICRO PELLET 50G',220,'OPTIMUM MICRO PELLET 50G.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/OPTIMUM CICHLID QUICK RED 100.jpg">
+    <h3>OPTIMUM CICHLID QUICK RED 100GM </h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('OPTIMUM CICHLID QUICK RED 100',180,'OPTIMUM CICHLID QUICK RED 100.jpg ')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/FOODOPTIMUM 100G.jpg">
+    <h3>FOODOPTIMUM 100GM</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('FOODOPTIMUM 100G ',120,'FOODOPTIMUM 100G.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/FOODOPTIMUM 200GM.jpg">
+    <h3>FOODOPTIMUM 200GM </h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('FOODOPTIMUM 200GM ',180,'FOODOPTIMUM 200GM.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/FOODOPTIMUM 500GM.jpg">
+    <h3>FOODOPTIMUM 500GM</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('FOODOPTIMUM 500GM',180,'FOODOPTIMUM 500GM.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/FOODOPTIMUM 1KG 1.25 MM.jpg">
+    <h3>FOODOPTIMUM 1KG 1.25 MM</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('FOODOPTIMUM 1KG 1.25 MM',180,'FOODOPTIMUM 1KG 1.25 MM.jpg')">Buy</button>
+  </div>
+
+    <div class="fish-card">
+    <img src="images/OPTIMUM HI COLOUR PRO & GROWTH SMALL 1.5KG.jpg">
+    <h3>OPTIMUM HI COLOUR PRO & GROWTH SMALL 1.5KG</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('OPTIMUM HI COLOUR PRO & GROWTH SMALL 1.5Kg',180,'OPTIMUM HI COLOUR PRO & GROWTH SMALL 1.5KG.jpg')">Buy</button>
+  </div>
+
+    <div class="fish-card">
+    <img src="images/OPTIMUM 3 IN 1 100G.jpg">
+    <h3>OPTIMUM 3 IN 1 100G</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('OPTIMUM 3 IN 1 100G',180,'OPTIMUM 3 IN 1 100G.jpg')">Buy</button>
+  </div>
+
+    <div class="fish-card">
+    <img src="images/OPTIMUM 3 IN 1 400G.jpg">
+    <h3>OPTIMUM 3 IN 1 400G.jpg</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('OPTIMUM 3 IN 1 400G',180,'OPTIMUM 3 IN 1 400G.jpg')">Buy</button>
+  </div>
+  
+  
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =
+    `buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>

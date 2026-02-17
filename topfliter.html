@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TOP FLITER</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">TOP FLITER</h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/TOP FILTER 10 W SOBO WP-780F.jpg">
+    <h3>TOP FILTER </h3>
+    <p>₹220 per piece</p>
+    <button onclick="buyFish('TOP FILTER ',220,'TOP FILTER 10 W SOBO WP-780F.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/TOP FILTER 15W SOBO WP-880F.jpg">
+    <h3>TOP FILTER </h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('TOP FILTER ',180,'TOP FILTER 15W SOBO WP-880F.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/TOP FILTER 25 W SOBO WP-1880F.webp">
+    <h3>TOP FILTER </h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('TOP FILTER ',120,'TOP FILTER 25 W SOBO WP-1880F.webp')">Buy</button>
+  </div>
+  
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =
+    `buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>

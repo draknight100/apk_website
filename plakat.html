@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Plakat  Varieties</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">Plakat betta Collection</h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/plakat1.jpg">
+    <h3>Plakat betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Plakat betta',180,'plakat1.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/plakat2.jpg">
+    <h3>Plakat betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Plakat betta',180,'plakat2.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/plakat3.jpg">
+    <h3>Plakat betta</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('Plakat betta',120,'plakat3.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/plakat4.jpg">
+    <h3>Plakat betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Plakat betta',180,'plakat4.jpg')">Buy</button>
+  </div>
+  <div class="fish-card">
+    <img src="images/plakat5.jpg">
+    <h3>Plakat betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Plakat betta',180,'plakat5.jpg')">Buy</button>
+  </div>
+  <div class="fish-card">
+    <img src="images/plakat6.jpg">
+    <h3>Plakat betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Plakat betta',180,'plakat6.jpg')">Buy</button>
+  </div>
+
+  <!-- <div class="fish-card">
+    <img src="images/plakat7.jpg">
+    <h3>HP Blue Guppy</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('HP Blue Guppy',180,'plakat7.jpg')">Buy</button>
+  </div> -->
+
+
+
+
+  
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =
+    `buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>

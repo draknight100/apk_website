@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login Page</title>
+
+<link rel="stylesheet" href="login.css">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="login-container">
+  <h2>LOGIN PAGE</h2>
+
+  <input type="email" id="email" placeholder="Email address">
+
+  <div class="password-box">
+    <input type="password" id="password" placeholder="Password">
+    <i class="fa-solid fa-eye" id="togglePass"></i>
+  </div>
+
+  <div class="options">
+    <label>
+      <input type="checkbox"> Remember for 30 days
+    </label>
+    <a href="forgot.html">Forgot password?</a>
+  </div>
+
+  <!-- IMPORTANT: type="button" -->
+  <button type="button" onclick="login()">Sign in</button>
+
+  <div class="google-btn" onclick="googleLogin()">
+    <img src="images/googlelogo.png" alt="Google">
+    Sign in with Google
+  </div>
+
+  <p id="error"></p>
+
+  <p class="signup">
+    Don’t have an account? <a href="signup.html">Sign up</a>
+  </p>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

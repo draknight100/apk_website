@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Plakat  Varieties</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">INTERNAL FLITER </h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/fliter4w.jpg">
+    <h3>Internal Fliter 4w </h3>
+    <p>₹220 per piece</p>
+    <button onclick="buyFish('Internal Fliter 4w',220,'fliter4w.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/fliter6w.jpg">
+    <h3>fliter 6w</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('fliter 6w',180,'fliter6w.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/FLITER15WHN1502.jpg">
+    <h3>FLITER 15W HN1502</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('FLITER 15W HN1502',120,'FLITER15WHN1502.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/fliter15w.jpg">
+    <h3>fliter 15w</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('fliter15w.',180,'fliter15w.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/fliter15w1200f.jpg">
+    <h3>fliter 15w 1200f</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('fliter 15w 1200f',180,'fliter15w1200f.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/fliter15w1502.webp">
+    <h3>fliter 15w 1502</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('fliter 15w',180,'fliter15w1502.webp')">Buy</button>
+  </div>
+
+  
+  <div class="fish-card">
+    <img src="images/fliter15w1503.jpg">
+    <h3>fliter 15w 1503</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('fliter 15w',180,'fliter15w1503.jpg')">Buy</button>
+  </div>
+
+  
+  <div class="fish-card">
+    <img src="images/FILTER 20W SOBO WP-2000F.webp">
+    <h3>FILTER 20W SOBO WP-2000F</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('FILTER 20W SOBO WP-2000F',180,'FILTER 20W SOBO WP-2000F.webp')">Buy</button>
+  </div>
+
+  
+  <div class="fish-card">
+    <img src="images/FILTER 20 W SOBO WP-3000F.jpeg">
+    <h3>FILTER 20W SOBO WP-3000F</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('FILTER 20W SOBO WP-3000F',180,'FILTER 20 W SOBO WP-3000F.jpeg')">Buy</button>
+  </div>
+
+ 
+
+
+
+
+  
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =
+    `buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>

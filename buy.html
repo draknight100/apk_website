@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Buy Fish</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- 🔒 LOGIN PROTECTION -->
+<script>
+if (localStorage.getItem("isLoggedIn") !== "true") {
+  alert("Please login to continue");
+  window.location.href = "login.html";
+}
+</script>
+</head>
+
+<body>
+
+<h2 id="fis" class="center">🛒 Buy Fish</h2>
+
+<center>
+<div class="buy-box">
+  <img id="fishImg" width="250" alt="Fish Image">
+  <h3 id="fishName"></h3>
+  <p id="fishRate"></p>
+
+  <label>Pairs:</label>
+  <input type="number" id="qty" min="1" value="1">
+
+  <h3 id="total"></h3>
+
+  <button onclick="sendWhatsApp()">BUYING</button>
+</div>
+</center>
+
+<script>
+/* ===== GET DATA FROM URL ===== */
+const params = new URLSearchParams(window.location.search);
+let name = params.get("name");
+let rate = params.get("rate");
+let img  = params.get("img");
+
+/* ===== SAVE URL DATA (IF EXISTS) ===== */
+if (name && rate && img) {
+  localStorage.setItem("fishName", name);
+  localStorage.setItem("fishPrice", rate);
+  localStorage.setItem("fishImage", img);
+}
+
+/* ===== LOAD FROM LOCAL STORAGE ===== */
+name = localStorage.getItem("fishName");
+rate = Number(localStorage.getItem("fishPrice"));
+img  = localStorage.getItem("fishImage");
+
+/* ===== SAFETY CHECK ===== */
+if (!name || !rate || !img) {
+  alert("Please select a fish first!");
+  window.location.href = "index.html";
+}
+
+/* ===== IMAGE FIX ===== */
+if (!img.startsWith("images/")) {
+  img = "images/" + img;
+}
+
+const fishImg = document.getElementById("fishImg");
+fishImg.src = img + "?v=" + Date.now();
+fishImg.onerror = function () {
+  this.src = "images/no-image.png";
+};
+
+/* ===== SHOW DETAILS ===== */
+document.getElementById("fishName").innerText = name;
+document.getElementById("fishRate").innerText = "₹" + rate + " per pair";
+
+/* ===== TOTAL CALC ===== */
+function calcTotal() {
+  const qty = Number(document.getElementById("qty").value);
+  document.getElementById("total").innerText =
+    "Total: ₹" + (qty * rate);
+}
+
+document.getElementById("qty").addEventListener("input", calcTotal);
+calcTotal();
+
+/* ===== WHATSAPP ORDER ===== */
+function sendWhatsApp() {
+  const qty = Number(document.getElementById("qty").value);
+  const total = qty * rate;
+
+  const msg =
+`🐠 APK AQUARIUM ORDER
+Fish: ${name}
+Pairs: ${qty}
+Price per pair: ₹${rate}
+Total Amount: ₹${total}`;
+
+  const phone = "918681096802"; // no + sign
+
+  const url =
+    "https://wa.me/" +
+    phone +
+    "?text=" +
+    encodeURIComponent(msg);
+
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>

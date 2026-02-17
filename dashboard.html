@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- 🔒 DASHBOARD PROTECTION -->
+<script>
+if (localStorage.getItem("isLoggedIn") !== "true") {
+  alert("Please login first");
+  window.location.href = "login.html";
+}
+</script>
+</head>
+
+<body>
+
+<h2 class="center">👋 Welcome to Dashboard</h2>
+<p class="center" id="userInfo"></p>
+
+<center>
+  <button onclick="goHome()">Go to Home</button>
+  <br><br>
+  <button onclick="logout()">Logout</button>
+</center>
+
+<script>
+/* ===== SHOW USER EMAIL ===== */
+const email = localStorage.getItem("userEmail");
+
+if (email) {
+  document.getElementById("userInfo").innerText =
+    "Logged in as: " + email;
+} else {
+  document.getElementById("userInfo").innerText =
+    "You are logged in";
+}
+
+/* ===== LOGOUT ===== */
+function logout() {
+  localStorage.removeItem("isLoggedIn");
+  localStorage.removeItem("userEmail");
+
+  alert("Logged out successfully");
+  window.location.href = "login.html";
+}
+
+/* ===== GO HOME ===== */
+function goHome() {
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

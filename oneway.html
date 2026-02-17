@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Plakat  Varieties</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">ONE WAY MOTOR </h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/oneway3wsobo108.jpg">
+    <h3>oneway 3w sobo 108</h3>
+    <p>₹220 per piece</p>
+    <button onclick="buyFish('oneway 3w sobo 108',220,'oneway3wsobo108.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/oneway3W HANA HN 108.jpg">
+    <h3>oneway3W HANA HN 108</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('oneway3W HANA HN 108',180,'oneway3W HANA HN 108.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/AIR PUMP 5 W SOBO SB-648twoway.jpg">
+    <h3>AIR PUMP 5 W SOBO SB-648t</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('AIR PUMP 5 W SOBO SB-648t',120,'AIR PUMP 5 W SOBO SB-648twoway.jpg')">Buy</button>
+  </div>
+  
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =`buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>

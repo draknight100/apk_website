@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Toys</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">Aqurium toys </h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/toyBA 0005.jpg">
+    <h3>toyBA 0005</h3>
+    <p>₹220 per piece</p>
+    <button onclick="buyFish('toyBA 0005',220,'toyBA 0005.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/toyBA 0006.jpg">
+    <h3>toyBA 0006</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('toyBA 0006',180,'toyBA 0006.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/TOYBA033.jpg">
+    <h3>TOYBA033</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('TOYBA033',120,'TOYBA033.jpg')">Buy</button>
+  </div>
+  
+  
+  <div class="fish-card">
+    <img src="images/toyCAMARA MAN.jpg">
+    <h3>CAMARA MAN</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('CAMARA MAN',120,'toyCAMARA MAN.jpg')">Buy</button>
+  </div>
+
+  
+  <div class="fish-card">
+    <img src="images/toyBASKETMAN.jpg">
+    <h3>BASKETMAN</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('BASKETMAN',120,'toyBASKETMAN.jpg')">Buy</button>
+  </div>
+  
+  
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =`buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>

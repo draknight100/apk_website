@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head><meta charset="UTF-8">
+
+<title>APK Aquarium</title>
+
+
+
+<!-- Favicon -->
+
+<link rel="icon" href="images/apklogo.jpeg">
+
+
+
+<!-- CSS -->
+
+<link rel="stylesheet" href="style.css">
+
+</head><body><!-- ================= NAVBAR ================= --><nav class="navbar"><div class="logo">
+
+    <img src="images/apklogo.jpeg" alt="logo">
+
+    <span>APK Aquarium</span>
+
+</div>
+
+
+
+<!-- ===== SEARCH BOX WITH MIC ===== -->
+
+<div class="search-box">
+
+    <input type="text" id="searchInput" placeholder="Search fish..." onkeyup="searchFish()">
+
+    <button class="mic-btn" onclick="startVoice()"></button>
+
+</div>
+
+
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+
+
+<ul class="nav-links" id="navMenu">
+
+    <li class="dropdown">
+
+        <a href="#">Fishes</a>
+
+        <ul class="dropdown-menu">
+
+            <li><a href="guppy.html">Guppy</a></li>
+
+            <li><a href="gold.html">Gold Fish</a></li>
+
+            <li><a href="molly.html">Molly</a></li>
+
+            <li><a href="monster.html">Monster</a></li>
+
+            <li><a href="betta.html">Betta </a></li>
+
+            <li><a href="gourami.html">Gourami </a></li>
+
+            <li><a href="angel.html">Angel </a></li>
+
+            <li><a href="parrot.html">Parrot </a></li> 
+
+            <li><a href="tetra.html">tetra </a></li> 
+
+            <li><a href="barb.html">barb </a></li>            
+
+        </ul>
+
+    </li>
+
+
+
+    <li class="dropdown">
+
+        <a href="#">Plants</a>
+
+        <ul class="dropdown-menu">
+
+            <li><a href="foxtail.html">Foxtail</a></li>
+
+            <li><a href="duckweed.html">Duckweed</a></li>
+
+            <li><a href="hydrilla.html">Hydrilla</a></li>
+
+            <li><a href="guppygrass.html">Guppy Grass</a></li>
+
+            <li><a href="amazonsworda.html">Amazonsword</a></li>
+
+            <li><a href="anubias.html">Anubias</a></li>
+
+            <li><a href="waterwisteria.html">Waterwisteria</a></li>
+
+            
+
+        </ul> 
+
+    </li>
+
+          
+
+
+
+    <li class="dropdown">
+
+        <a href="#">Accessories</a>
+
+        <ul class="dropdown-menu">
+
+             <!-- <li><a href="accessories.html">Accessories</a></li> -->
+
+             <li><a href="filter.html">Internal fliter</a></li>
+
+             <li><a href="oneway.html">One way motor</a></li>
+
+             <li><a href="topfliter.html">Top Fliter</a></li>
+
+             <li><a href="hangon.html">Hangon Fliter</a></li>
+
+        </ul>
+
+    </li>
+
+    
+
+    <li class="dropdown">
+
+        <a href="#">Toys</a>
+
+        <ul class="dropdown-menu">
+
+            <li><a href="toys.html">Toys</a></li>
+
+        </ul>
+
+    </li>
+
+    <li class="dropdown">
+
+        <li><a href="#">Food</a></li>
+
+        <ul class="dropdown-menu">
+
+            <li><a href="optimum.html">OPtimum</a></li>
+            
+            <li><a href="taiyofood.html">Taiyo</a></li>
+
+        </ul>
+
+    </li>
+
+    
+
+    <li><a href="#">Medicine</a></li>
+
+    <li><a href="login.html">Login</a></li>
+
+</ul>
+
+</nav><!-- ================= BACKGROUND VIDEO ================= --><div class="video-bg"><video autoplay muted loop playsinline>
+
+    <source src="VIDEO1.mp4" type="video/mp4">
+
+</video>
+
+
+
+<div class="video-content">
+
+    <h1>Welcome to APK Aquarium</h1>
+
+    <button type="button" onclick="scrollToFish()">View Fishes</button>
+
+</div>
+
+</div> <!-- ================= FISH SECTION ================= --><section id="fish" class="fish-grid"><div class="fish-card center" data-name="guppy" onclick="goGuppy()">
+
+    <img src="images/guppyfront.jpg">
+
+    <h3>Guppy Fish</h3>
+
+    <!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+
+
+<div class="fish-card center" data-name="gold" onclick="goGold()">
+
+    <img src="images/goldimage.jpg">
+
+    <h3>Gold Fish</h3>
+
+    <!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+
+
+<div class="fish-card center" data-name="molly" onclick="goMolly()">
+
+    <img src="images/mollyimage.jpg">
+
+    <h3>Molly Fish</h3>
+
+    <!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+
+
+<div class="fish-card center" data-name="monster" onclick="goMonster()">
+
+    <img src="images/monsterfront.jpg">
+
+    <h3>Monster Fish</h3>
+
+    <!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+
+
+<div class="fish-card center" data-name="betta" onclick="goBetta()">
+
+    <img src="images/bettafront1.jpg">
+
+    <h3>Betta Fish</h3>
+
+    <!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+
+
+<div class="fish-card center" data-name="gourami" onclick="goGourami()">
+
+<img src="images/grofront.jpg">
+
+<h3>Gourami Fish</h3>
+
+<!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+<div class="fish-card center" data-name="angel" onclick="goAngel()"
+><img src="images/angelfront.jpg">
+<h3>Angel Fish</h3>
+
+<!-- <button class="buy-btn">Click</button> -->
+
+</div><div class="fish-card center" data-name="guppy" onclick="goParrot()">
+    <img src="images/parrotfront.jpg">
+
+    <h3>Parrot Fish</h3>
+
+    <!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+
+
+
+
+<div class="fish-card center" data-name="tetra" onclick="goTetra()">
+
+    <img src="images/wtetrafront.jpg">
+
+    <h3>Terta</h3>
+
+    <!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+
+
+ <div class="fish-card center" data-name="tetra" onclick="goBarb()">
+
+    <img src="images/barbfront.jpg">
+
+    <h3>barb fish</h3>
+
+    <!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+    <!-- ================= PLANTS SECTION ================= -->
+
+
+
+<div class="fish-card center" data-name="tetra" onclick="goPlants()">
+
+    <img src="images/plantfront.jpg">
+
+    <h3>AQUARIUM PLANTS</h3>
+
+    <!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+
+
+<!-- ================= AQUARIUM ACCESSORIES SECTION ================= -->
+
+
+
+<div class="fish-card center" data-name="Accessories" onclick="goAccessories()">
+
+    <img src="images/accessoriesfront.jpg">
+
+    <h3>AQUARIUM Fliter</h3>
+
+    <!-- <button class="buy-btn">Click</button> -->
+
+</div>
+
+
+
+<!-- ================= AQUARIUM TOYS SECTION ================= -->
+
+
+
+    <div class="fish-card center" data-name="Toys" onclick="goToys()">
+
+     <img src="images/toysfront.jpg">
+
+     <h3>AQUARIUM TOYS</h3>
+
+     <!-- <button class="buy-btn">Click</button> -->
+
+    </div>
+
+    <!-- ================= AQUARIUM FISH FOOD SECTION ================= -->
+
+    <div class="fish-card center" data-name="Toys" onclick="goFood()">
+
+     <img src="images/fishfoodfront.jpg">
+
+     <h3>AQUARIUM FISH FOOD</h3>
+
+     <!-- <button class="buy-btn">Click</button> -->
+
+    </div>
+
+
+</section><section id="searchResults"></section>
+<!-- ================= FOOTER ================= -->
+ <footer class="center"><a href="https://www.youtube.com/@APKAQUARIUM" target="_blank">YouTube</a> |
+
+<a href="https://instagram.com" target="_blank">Instagram</a>
+
+</footer><script src="script.js"></script></body></html>

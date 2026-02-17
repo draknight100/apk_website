@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aligater Gar Fish Varieties</title>
+
+  <!-- Common CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 class="center" id="colour">🐟 Aligater Gar Fish Varieties</h2>
+
+<section class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/gar1.jpg"/>
+    
+    <h3>Aligater Gar</h3>
+        <select class="sizeSelect" onchange="updatePrice(this)">
+      <option value="">Select Size</option>
+      <option value="30">Small – ₹30</option>
+      <option value="45">Medium – ₹45</option>
+      <option value="70">Large – ₹70</option>
+    </select>
+
+    <p>Price: ₹<span class="price">0</span></p>
+
+    <button onclick="buyFish(this,'Aligater Gar','gar2.jpg')">
+      Buy
+    </button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/gar2.jpg"/>
+    
+    <h3>Golden Aligater Gar</h3>
+
+        <select class="sizeSelect" onchange="updatePrice(this)">
+      <option value="">Select Size</option>
+      <option value="30">Small – ₹30</option>
+      <option value="45">Medium – ₹45</option>
+      <option value="70">Large – ₹70</option>
+    </select>
+
+    <p>Price: ₹<span class="price">0</span></p>
+
+    <button onclick="buyFish(this,'Golden Aligater Gar','gar2.jpg')">
+      Buy
+    </button>
+  </div>
+
+
+
+</section>
+
+<script>
+  function updatePrice(selectBox) {
+  let card = selectBox.closest(".fish-card");
+  card.querySelector(".price").innerText =
+    selectBox.value || 0;
+}
+
+function buyFish(button, fishName, imgPath) {
+  let card = button.closest(".fish-card");
+  let sizeSelect = card.querySelector(".sizeSelect");
+
+  if (sizeSelect.value === "") {
+    alert("Please select a size");
+    return;
+  }
+
+  let sizeText =
+    sizeSelect.options[sizeSelect.selectedIndex].text;
+  let price = sizeSelect.value;
+
+  window.location.href =
+    "buy.html?name=" + encodeURIComponent(fishName) +
+    "&size=" + encodeURIComponent(sizeText) +
+    "&rate=" + price +
+    "&img=" + imgPath;
+}
+</script>
+</body>
+</html>

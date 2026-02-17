@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Parrot Varieties</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">Parrot Fish</h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/parrot1.jpg">
+    <h3>Parrot Fish</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Parrot Fish,180','parrot1.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/parrot3.jpg">
+    <h3>Parrot Fish</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Parrot Fish',180,'parrot3.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/parrot5.jpg">
+    <h3>Parrot Fish</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('Parrot Fish',120,'parrot5.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/parrot6.jpg">
+    <h3>Parrot Fish</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Parrot Fish',180,'parrot6.jpg')">Buy</button>
+  </div>
+
+  
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =
+    `buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FullMoon Betta Varieties</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">🐟 Full Moon Betta Collection</h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/flbetta2.jpg">
+    <h3>FullMoon Betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('FullMoon Betta',180,'flbetta2.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/flbetta3.jpg">
+    <h3>FullMoon Betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('FullMoon Betta',180,'flbetta3.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/flbetta4.jpg">
+    <h3>FullMoon Betta</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('FullMoon Betta',120,'flbetta4.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/flbetta5.jpg">
+    <h3>FullMoon Betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('FullMoon Betta',180,'flbetta5.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/flbetta6.jpg">
+    <h3>FullMoon Betta</h3>
+    <p>₹300 per pair</p>
+    <button onclick="buyFish('FullMoon Betta',300,'flbetta6.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/flbetta7.jpg">
+    <h3>FullMoon Betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('FullMoon Betta',180,'flbetta7.jpg')">Buy</button>
+  </div>
+
+  
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =
+    `buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>

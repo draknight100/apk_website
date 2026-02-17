@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Oscar Fish Varieties</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 class="center" id="colour">🐟 Oscar Fish Varieties</h2>
+
+<section class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/oscar1.jpg"
+         onclick="buyFish('Red Oscar',350,'images/oscar1.jpg')">
+    <h3>Red Oscar</h3>
+    
+    <select class="sizeSelect" onchange="updatePrice(this)">
+      <option value="">Select Size</option>
+      <option value="90">Small – ₹90</option>
+      <option value="350">Medium – ₹350</option>
+      <option value="780">Large – ₹780</option>
+    </select>
+
+    <p>Price: ₹<span class="price">0</span></p>
+    <button onclick="buyFish(this,'Red Oscar','images/oscar1.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/oscar2.jpg"
+         onclick="buyFish('Tiger Oscar',400,'images/oscar2.jpg')">
+    <h3>Tiger Oscar</h3>
+    
+    <select class="sizeSelect" onchange="updatePrice(this)">
+      <option value="">Select Size</option>
+      <option value="30">Small – ₹30</option>
+      <option value="45">Medium – ₹45</option>
+      <option value="70">Large – ₹70</option>
+    </select>
+
+    <p>Price: ₹<span class="price">0</span></p>
+    <button onclick="buyFish(this,'Tiger Oscar','images/oscar2.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/oscar3.jpg"
+         onclick="buyFish('Albino Oscar',450,'images/oscar3.jpg')">
+    <h3>Albino Oscar</h3>
+    
+    <select class="sizeSelect" onchange="updatePrice(this)">
+      <option value="">Select Size</option>
+      <option value="30">Small – ₹30</option>
+      <option value="45">Medium – ₹45</option>
+      <option value="70">Large – ₹70</option>
+    </select>
+
+    <p>Price: ₹<span class="price">0</span></p>
+    <button onclick="buyFish(this,'Albino Oscar','images/oscar3.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/oscar4.jpg"
+         onclick="buyFish('Albino Oscar',450,'images/oscar4.jpg')">
+    <h3>Albino Oscar</h3>
+   
+    <select class="sizeSelect" onchange="updatePrice(this)">
+      <option value="">Select Size</option>
+      <option value="30">Small – ₹30</option>
+      <option value="45">Medium – ₹45</option>
+      <option value="70">Large – ₹70</option>
+    </select>
+
+    <p>Price: ₹<span class="price">0</span></p>
+    <button onclick="buyFish(this,'Albino Oscar','images/oscar4.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/oscar5.jpg"
+         onclick="buyFish('Albino Oscar',450,'images/oscar5.jpg')">
+    <h3>Albino Oscar</h3>
+    
+    <select class="sizeSelect" onchange="updatePrice(this)">
+      <option value="">Select Size</option>
+      <option value="30">Small – ₹30</option>
+      <option value="45">Medium – ₹45</option>
+      <option value="70">Large – ₹70</option>
+    </select>
+
+    <p>Price: ₹<span class="price">0</span></p>
+    <button onclick="buyFish(this,'Albino Oscar','images/oscar5.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/oscar6.jpg"
+         onclick="buyFish('Albino Oscar',450,'images/oscar6.jpg')">
+    <h3>Albino Oscar</h3>
+   
+    <select class="sizeSelect" onchange="updatePrice(this)">
+      <option value="">Select Size</option>
+      <option value="30">Small – ₹30</option>
+      <option value="45">Medium – ₹45</option>
+      <option value="70">Large – ₹70</option>
+    </select>
+
+    <p>Price: ₹<span class="price">0</span></p>
+    <button onclick="buyFish(this,'Albino Oscar','images/oscar6.jpg')">Buy</button>
+  </div>
+
+
+</section>
+
+<!-- VERY IMPORTANT -->
+<script>
+  function updatePrice(selectBox) {
+  let card = selectBox.closest(".fish-card");
+  card.querySelector(".price").innerText =
+    selectBox.value || 0;
+}
+
+function buyFish(button, fishName, imgPath) {
+  let card = button.closest(".fish-card");
+  let sizeSelect = card.querySelector(".sizeSelect");
+
+  if (sizeSelect.value === "") {
+    alert("Please select a size");
+    return;
+  }
+
+  let sizeText =
+    sizeSelect.options[sizeSelect.selectedIndex].text;
+  let price = sizeSelect.value;
+
+  window.location.href =
+    "buy.html?name=" + encodeURIComponent(fishName) +
+    "&size=" + encodeURIComponent(sizeText) +
+    "&rate=" + price +
+    "&img=" + imgPath;
+}
+</script>
+
+</body>
+</html>

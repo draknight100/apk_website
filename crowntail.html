@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Guppy Varieties</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="center" id="colour">🐟 Crowntail Betta Collection</h2>
+
+<div class="fish-grid">
+
+  <div class="fish-card">
+    <img src="images/crowntail1.jpg">
+    <h3>Crowntail betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Crown tail betta',180,'crowntail1.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/crowntail2.jpg">
+    <h3>Crowntail betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Crowntail betta',180,'crowntail2.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/crowntail3.jpg">
+    <h3>Crowntail betta</h3>
+    <p>₹120 per pair</p>
+    <button onclick="buyFish('Crowntail betta',120,'crowntail3.jpg')">Buy</button>
+  </div>
+
+  <div class="fish-card">
+    <img src="images/crowntail4.jpg">
+    <h3>Crowntail betta</h3>
+    <p>₹180 per pair</p>
+    <button onclick="buyFish('Crowntail betta',180,'crowntail4.jpg')">Buy</button>
+  </div>
+
+  
+</div>
+
+<script>
+function buyFish(name, rate, img) {
+  window.location.href =
+    `buy.html?name=${encodeURIComponent(name)}&rate=${rate}&img=${img}`;
+}
+</script>
+
+</body>
+</html>
